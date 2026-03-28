@@ -1,0 +1,7 @@
+{
+  "name": "FlipMaster AI",
+  "description": "Software intelligente per il flipping immobiliare: trova immobili sottocosto, analizza il mercato locale e calcola il ROI delle ristrutturazioni.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
